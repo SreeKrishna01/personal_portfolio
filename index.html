@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sree Krishnan — Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">SK<span class="dot">.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"     class="nav-link active">Home</a></li>
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class='bx bx-sun'  id="iconSun"></i>
+        <i class='bx bx-moon' id="iconMoon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO / HOME ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-content reveal">
+      <p class="greeting">&nbsp; Hello, I'm</p>
+      <h1 class="hero-name">Sree Krishnan</h1>
+      <h2 class="hero-role">
+        I'm a <span id="typed" class="typed"></span><span class="cursor" aria-hidden="true">|</span>
+      </h2>
+      <p class="hero-desc">
+        Hi, I am Sree Krishnan from Puducherry, currently pursuing B.Tech in Computer Science
+        and Engineering (2nd Year). I have a strong interest in coding and building a solid
+        foundation in software development. I am particularly interested in
+        <strong>Artificial Intelligence</strong> and <strong>Web Development</strong>,
+        actively exploring these domains to gain practical experience and build real-world projects.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+        <a href="Sree_Krishnan_Resume (1).pdf" class="btn btn-ghost" download>Download CV <i class='bx bx-download'></i></a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" aria-label="GitHub">   <i class='bx bxl-github'></i></a>
+        <a href="#" aria-label="LinkedIn"> <i class='bx bxl-linkedin'></i></a>
+        <a href="#" aria-label="Twitter">  <i class='bx bxl-twitter'></i></a>
+        <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+      </div>
+    </div>
+
+    <!-- Profile photo -->
+    <div class="hero-img reveal">
+      <div class="ring-wrap">
+        <div class="profile-ring"></div>
+        <div class="profile-img">
+          <img src="profile.png" alt="Sree Krishnan profile photo" />
+        </div>
+      </div>
+      <span class="badge badge-tl"><i class='bx bx-code-alt'></i> Web Dev</span>
+      <span class="badge badge-br"><i class='bx bx-brain'></i> AI Enthusiast</span>
+      <span class="badge badge-bl">🎓 B.Tech CSE</span>
+    </div>
+
+    <a href="#about" class="scroll-arrow" aria-label="Scroll to About">
+      <i class='bx bx-chevron-down'></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About <span>Me</span></h2>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <p class="bio">
+            <strong>Computer Science Engineer (2nd Year)</strong> | Passionate about Coding &amp; Technology |
+            Skilled in Java, HTML, CSS | Turning Ideas into Code | Driven by Innovation &amp; Continuous Learning | Web Developer.
+          </p>
+          <p class="bio">
+            I have developed skills in Java, HTML, and CSS, and I enjoy working on college projects
+            that help me improve my problem-solving abilities and technical knowledge. Through
+            continuous learning and practice, I am strengthening my understanding of programming
+            and web development.
+          </p>
+          <p class="bio">
+            I am a quick learner, self-motivated, and passionate about solving problems. I am
+            currently seeking <strong>internship opportunities</strong> where I can apply my skills,
+            gain industry exposure, and grow as a future software engineer.
+          </p>
+          <div class="stat-cards">
+            <div class="stat-card"><span class="stat-num">3+</span><span>Projects</span></div>
+            <div class="stat-card"><span class="stat-num">2nd</span><span>Year B.Tech</span></div>
+            <div class="stat-card"><span class="stat-num">4+</span><span>Skills</span></div>
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+          <h3 class="sub-heading">Education</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-body">
+                <span class="tl-year">2024 – 2028</span>
+                <h4>B.Tech — Computer Science &amp; Engineering</h4>
+                <p>Currently pursuing (2nd Year) | Batch 2024–2028</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-body">
+                <span class="tl-year">Interests</span>
+                <h4>Artificial Intelligence &amp; Web Development</h4>
+                <p>Actively exploring AI and building web projects</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-body">
+                <span class="tl-year">Location</span>
+                <h4>Puducherry, India</h4>
+                <p>Open to remote internships &amp; collaborations</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-summary-box">
+            <h4><i class='bx bx-code-curly'></i> Skills Summary</h4>
+            <p>I have developed skills in Java, HTML, and CSS, and I enjoy working on college
+            projects that help me improve my problem-solving abilities and technical knowledge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Technical <span>Skills</span></h2>
+      <p class="section-sub reveal">Technologies I have learned and practise regularly</p>
+
+      <div class="skills-grid">
+        <!-- Progress bars -->
+        <div class="skill-bars reveal">
+          <div class="skill-row">
+            <div class="skill-meta"><span><i class='bx bxl-html5'></i> HTML</span><span class="pct">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span><i class='bx bxl-css3'></i> CSS</span><span class="pct">80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span><i class='bx bxl-java'></i> Java</span><span class="pct">75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span><i class='bx bxl-javascript'></i> JavaScript</span><span class="pct">60%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="60"></div></div>
+          </div>
+        </div>
+
+        <!-- Tag pills -->
+        <div class="skill-tags reveal">
+          <div class="tag-group">
+            <h4>Frontend</h4>
+            <div class="tags">
+              <span class="tag"><i class='bx bxl-html5'></i> HTML5</span>
+              <span class="tag"><i class='bx bxl-css3'></i> CSS3</span>
+              <span class="tag"><i class='bx bxl-javascript'></i> JavaScript</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+          </div>
+          <div class="tag-group">
+            <h4>Programming</h4>
+            <div class="tags">
+              <span class="tag"><i class='bx bxl-java'></i> Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </div>
+          <div class="tag-group">
+            <h4>Tools &amp; Interests</h4>
+            <div class="tags">
+              <span class="tag"><i class='bx bxl-git'></i> Git</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">AI/ML</span>
+              <span class="tag">Web Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">My <span>Projects</span></h2>
+      <p class="section-sub reveal">Real-world projects I've built</p>
+
+      <div class="projects-grid">
+        <!-- Project 1: EduNova -->
+        <article class="project-card reveal">
+          <div class="project-img">
+            <div class="mock mock-edu">
+              <div class="mock-topbar"><span></span><span></span><span></span></div>
+              <div class="mock-body">
+                <div class="mock-icon">🎓</div>
+                <div class="mock-line l80"></div>
+                <div class="mock-line l60"></div>
+                <div class="mock-boxes">
+                  <div class="mock-box blue"></div>
+                  <div class="mock-box blue"></div>
+                  <div class="mock-box blue"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://sreekrishna01.github.io/Edu_nova/" class="btn btn-sm btn-primary">Live Demo</a>
+              <a href="https://github.com/SreeKrishna01/Edu_nova" class="btn btn-sm btn-ghost">GitHub <i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>Java</span></div>
+            <h3>EduNova — Education Platform</h3>
+            <p>A modern education app that connects students with courses, study materials, and interactive quizzes. Designed to make learning accessible and engaging for everyone.</p>
+          </div>
+          
+        </article>
+        <!-- Project 2: LoveLink App -->
+        <article class="project-card reveal">
+          <div class="project-img">
+            <div class="mock mock-pink">
+              <div class="mock-topbar"><span></span><span></span><span></span></div>
+              <div class="mock-body">
+                <div class="mock-heart">❤️</div>
+                <div class="mock-line l75"></div>
+                <div class="mock-line l50"></div>
+                <div class="mock-boxes">
+                  <div class="mock-box pink"></div>
+                  <div class="mock-box pink"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+              <a href="https://github.com/SreeKrishna01/lik" class="btn btn-sm btn-ghost">GitHub <i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h3>LoveLink — Couple Friendly App</h3>
+            <p>A couple-friendly and lovely app designed to strengthen bonds — featuring shared memories, love notes, special date reminders, and surprise messages for partners.</p>
+          </div>
+        
+        </article>
+
+      
+
+        <!-- Project 3: InAmigos Foundation -->
+        <article class="project-card reveal">
+          <div class="project-img">
+            
+            <div class="mock mock-org">
+              <div class="mock-topbar"><span></span><span></span><span></span></div>
+              <div class="mock-body">
+                <div class="mock-icon">🌐</div>
+                <div class="mock-line l80"></div>
+                <div class="mock-line l55"></div>
+                <div class="mock-boxes">
+                  <div class="mock-box green"></div>
+                  <div class="mock-box green"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://sreekrishna01.github.io/InAmigos-Foundation/" class="btn btn-sm btn-primary">Live Demo</a>
+              <a href="https://github.com/SreeKrishna01/InAmigos-Foundation" class="btn btn-sm btn-ghost">GitHub <i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h3>InAmigos Foundation — Official Website</h3>
+            <p>An advanced cloned and improved official website for InAmigos Foundation — featuring a modern UI, better UX, responsive layout, and enhanced content sections.</p>
+          </div>
+         
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+      <p class="section-sub reveal">Looking for internships &amp; collaboration opportunities</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="cinfo-card">
+            <i class='bx bx-map-pin'></i>
+            <div><h4>Location</h4><p>Puducherry, India</p></div>
+          </div>
+          <div class="cinfo-card">
+            <i class='bx bx-envelope'></i>
+            <div><h4>Email</h4><p>sreekrishnan24td0842@svcet.ac.in</p></div>
+          </div>
+          <div class="cinfo-card">
+            <i class='bx bx-graduation'></i>
+            <div><h4>Education</h4><p>B.Tech CSE, 2nd Year (2024–2028)</p></div>
+          </div>
+          <div class="availability">
+            <span class="avail-dot"></span> Open to Internship Opportunities
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" />
+              <span class="err" id="nameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" />
+              <span class="err" id="emailErr"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship inquiry…" />
+            <span class="err" id="subjectErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity…"></textarea>
+            <span class="err" id="msgErr"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class='bx bx-send'></i>
+          </button>
+          <p class="form-success" id="formSuccess">✅ Message sent! I'll reply soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2025 Sree Krishnan. Designed &amp; built with </p>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub">   <i class='bx bxl-github'></i></a>
+        <a href="#" aria-label="LinkedIn"> <i class='bx bxl-linkedin'></i></a>
+        <a href="#" aria-label="Twitter">  <i class='bx bxl-twitter'></i></a>
+        <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+      </div>
+    </div>
+    <a href="#home" class="back-top" id="backTop" aria-label="Back to top">
+      <i class='bx bx-chevron-up'></i>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
